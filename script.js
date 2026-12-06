@@ -6,7 +6,7 @@ const activeGames = [
     { name: "aviator", folder: "aviator", sub: "187X CRASH FLY", c1: "#1565c0", c2: "#061530", theme: "aviator", img: "game2.jpg" },
     { name: "bingo", folder: "bingo", sub: "MEGA JACKPOT", c1: "#1e88e5", c2: "#051938", theme: "bingo", img: "game3.jpg" },
     { name: "cards", folder: "cards", sub: "HIGH LOW VIP", c1: "#0d47a1", c2: "#04122b", theme: "cards", img: "game4.jpg" },
-    { name: "chickroad", folder: "chicken", sub: "CROSS & WIN 50X", c1: "#2979ff", c2: "#061838", theme: "chicken", img: "game5.jpg" },
+    { name: "chicken", folder: "chicken", sub: "CROSS & WIN 50X", c1: "#2979ff", c2: "#061838", theme: "chicken", img: "game5.jpg" },
     { name: "megablock", folder: "megaBlock", sub: "SUPER MULTIPLIER", c1: "#2196f3", c2: "#071d42", theme: "blocks", img: "game6.jpg" },
     { name: "aviamaster", folder: "aviaMaster", sub: "SKY ACE 250X", c1: "#00b0ff", c2: "#041c38", theme: "aviamaster", img: "game7.jpg" },
     { name: "HIT", folder: "HIT", sub: "INSTANT STRIKE", c1: "#1e88e5", c2: "#051836", theme: "hit", img: "game8.jpg" },
