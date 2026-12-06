@@ -3,17 +3,17 @@
 // Place game1.jpg ... game12.jpg directly in the root folder (same level as index.html, style.css, script.js)
 const activeGames = [
     { name: "keno", folder: "Keno", sub: "100X LUCKY BALLS", c1: "#1976d2", c2: "#051938", theme: "keno", img: "game1.jpg" },
-    { name: "aviator", folder: "Aviator", sub: "187X CRASH FLY", c1: "#1565c0", c2: "#061530", theme: "aviator", img: "game2.jpg" },
-    { name: "bingo", folder: "Bingo", sub: "MEGA JACKPOT", c1: "#1e88e5", c2: "#051938", theme: "bingo", img: "game3.jpg" },
-    { name: "cards", folder: "Cards", sub: "HIGH LOW VIP", c1: "#0d47a1", c2: "#04122b", theme: "cards", img: "game4.jpg" },
-    { name: "chick Road", folder: "Chicken", sub: "CROSS & WIN 50X", c1: "#2979ff", c2: "#061838", theme: "chicken", img: "game5.jpg" },
-    { name: "mega Block", folder: "MegaBlock", sub: "SUPER MULTIPLIER", c1: "#2196f3", c2: "#071d42", theme: "blocks", img: "game6.jpg" },
-    { name: "avia Master", folder: "AviaMaster", sub: "SKY ACE 250X", c1: "#00b0ff", c2: "#041c38", theme: "aviamaster", img: "game7.jpg" },
-    { name: "hit", folder: "Hit", sub: "INSTANT STRIKE", c1: "#1e88e5", c2: "#051836", theme: "hit", img: "game8.jpg" },
-    { name: "rabbit Road", folder: "RabbitRoad", sub: "MEGAWAYS 500X", c1: "#1565c0", c2: "#05142e", theme: "rabbit", img: "game9.jpg" },
-    { name: "mines", folder: "Mines", sub: "DIAMONDS & BOMBS", c1: "#2962ff", c2: "#051233", theme: "mines", img: "game10.jpg" },
-    { name: "fish Road", folder: "FishRoad", sub: "WILD OCEAN WIN", c1: "#0288d1", c2: "#011d38", theme: "fish", img: "game11.jpg" },
-    { name: "penalty", folder: "Penalty", sub: "SHOOTOUT PRO", c1: "#0091ea", c2: "#02203b", theme: "penalty", img: "game12.jpg" }
+    { name: "aviator", folder: "aviator", sub: "187X CRASH FLY", c1: "#1565c0", c2: "#061530", theme: "aviator", img: "game2.jpg" },
+    { name: "bingo", folder: "bingo", sub: "MEGA JACKPOT", c1: "#1e88e5", c2: "#051938", theme: "bingo", img: "game3.jpg" },
+    { name: "cards", folder: "cards", sub: "HIGH LOW VIP", c1: "#0d47a1", c2: "#04122b", theme: "cards", img: "game4.jpg" },
+    { name: "chickroad", folder: "chicken", sub: "CROSS & WIN 50X", c1: "#2979ff", c2: "#061838", theme: "chicken", img: "game5.jpg" },
+    { name: "megablock", folder: "megaBlock", sub: "SUPER MULTIPLIER", c1: "#2196f3", c2: "#071d42", theme: "blocks", img: "game6.jpg" },
+    { name: "aviamaster", folder: "aviaMaster", sub: "SKY ACE 250X", c1: "#00b0ff", c2: "#041c38", theme: "aviamaster", img: "game7.jpg" },
+    { name: "HIT", folder: "HIT", sub: "INSTANT STRIKE", c1: "#1e88e5", c2: "#051836", theme: "hit", img: "game8.jpg" },
+    { name: "rabbitroad", folder: "rabbitRoad", sub: "MEGAWAYS 500X", c1: "#1565c0", c2: "#05142e", theme: "rabbit", img: "game9.jpg" },
+    { name: "mines", folder: "mines", sub: "DIAMONDS & BOMBS", c1: "#2962ff", c2: "#051233", theme: "mines", img: "game10.jpg" },
+    { name: "ish road", folder: "fishRoad", sub: "WILD OCEAN WIN", c1: "#0288d1", c2: "#011d38", theme: "fish", img: "game11.jpg" },
+    { name: "penalty", folder: "penalty", sub: "SHOOTOUT PRO", c1: "#0091ea", c2: "#02203b", theme: "penalty", img: "game12.jpg" }
 ];
 
 // ==================== 2. THE 30 COMING SOON GAMES ====================
