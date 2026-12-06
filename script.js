@@ -9,7 +9,7 @@ const activeGames = [
     { name: "chick Road", folder: "Chicken", sub: "CROSS & WIN 50X", c1: "#2979ff", c2: "#061838", theme: "chicken", img: "game5.jpg" },
     { name: "mega Block", folder: "MegaBlock", sub: "SUPER MULTIPLIER", c1: "#2196f3", c2: "#071d42", theme: "blocks", img: "game6.jpg" },
     { name: "avia Master", folder: "AviaMaster", sub: "SKY ACE 250X", c1: "#00b0ff", c2: "#041c38", theme: "aviamaster", img: "game7.jpg" },
-    { name: "hit", folder: "Hit", sub: "INSTANT STRIKE", c1: "#1e88e5", c2: "#051836", theme: "hit", img: "game8.jpg" },
+    { name: "Hit", folder: "Hit", sub: "INSTANT STRIKE", c1: "#1e88e5", c2: "#051836", theme: "hit", img: "game8.jpg" },
     { name: "rabbit Road", folder: "RabbitRoad", sub: "MEGAWAYS 500X", c1: "#1565c0", c2: "#05142e", theme: "rabbit", img: "game9.jpg" },
     { name: "mines", folder: "Mines", sub: "DIAMONDS & BOMBS", c1: "#2962ff", c2: "#051233", theme: "mines", img: "game10.jpg" },
     { name: "fish Road", folder: "FishRoad", sub: "WILD OCEAN WIN", c1: "#0288d1", c2: "#011d38", theme: "fish", img: "game11.jpg" },
