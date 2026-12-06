@@ -2,7 +2,7 @@
 // Exact folder names for VS Code: Keno, Aviator, Bingo, Cards, Chicken, MegaBlock, AviaMaster, Hit, RabbitRoad, Mines, FishRoad, Penalty
 // Place game1.jpg ... game12.jpg directly in the root folder (same level as index.html, style.css, script.js)
 const activeGames = [
-    { name: "Keno", folder: "Keno", sub: "100X LUCKY BALLS", c1: "#1976d2", c2: "#051938", theme: "keno", img: "game1.jpg" },
+    { name: "keno", folder: "keno", sub: "100X LUCKY BALLS", c1: "#1976d2", c2: "#051938", theme: "keno", img: "game1.jpg" },
     { name: "aviator", folder: "aviator", sub: "187X CRASH FLY", c1: "#1565c0", c2: "#061530", theme: "aviator", img: "game2.jpg" },
     { name: "bingo", folder: "bingo", sub: "MEGA JACKPOT", c1: "#1e88e5", c2: "#051938", theme: "bingo", img: "game3.jpg" },
     { name: "cards", folder: "cards", sub: "HIGH LOW VIP", c1: "#0d47a1", c2: "#04122b", theme: "cards", img: "game4.jpg" },
